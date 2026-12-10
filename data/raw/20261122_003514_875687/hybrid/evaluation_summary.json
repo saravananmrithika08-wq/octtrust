@@ -1,0 +1,21 @@
+{
+  "validation_replay": {
+    "accuracy": 0.9670605084138919,
+    "loss": 0.11411008249242202
+  },
+  "test": {
+    "accuracy": 0.9685377189846264,
+    "loss": 0.10535837434949331,
+    "test_images": 2797,
+    "correct_predictions": 2709,
+    "errors": 88,
+    "macro_precision": 0.96884207880787,
+    "macro_recall": 0.9685069586573885,
+    "macro_f1": 0.9684785661483286
+  },
+  "checkpoint": "C:\\Users\\Admin\\PycharmProjects\\OCTClassifier\\OCT_Conference_PyCharm\\conference_hybrid_runs\\20261120_193819_248301\\best_hybrid.keras",
+  "checkpoint_sha256": "9044a275bb50f98f68a878558078cee0e24ee2e1aa149b9863a128596dba3a2e",
+  "dataset_manifest_sha256": "d09e38c2043e12468c2a488fc34fa4c321ef03200c33da59fc21514b8f8ac695",
+  "selected_epoch": 21,
+  "epochs_completed": 31
+}

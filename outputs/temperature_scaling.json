@@ -1,0 +1,55 @@
+{
+  "bundle_dir": "20261122_003514_875687",
+  "provenance_note": "thresholds chosen on validation",
+  "n_val": 2793,
+  "n_test": 2797,
+  "n_bins": 15,
+  "models": {
+    "cnn": {
+      "temperature": 1.0425749528291168,
+      "val_nll_before": 0.1363467578383635,
+      "val_nll_after": 0.13615818620371228,
+      "test_before": {
+        "ece": 0.011111544107972857,
+        "brier_score": 0.07018681367537541,
+        "negative_log_likelihood": 0.13405172961820652,
+        "errors_confidence": {
+          "gt_0.99": 5,
+          "gt_0.95": 17
+        }
+      },
+      "test_after": {
+        "ece": 0.007292309074953752,
+        "brier_score": 0.0702004422868389,
+        "negative_log_likelihood": 0.13401982800786538,
+        "errors_confidence": {
+          "gt_0.99": 5,
+          "gt_0.95": 15
+        }
+      }
+    },
+    "hybrid": {
+      "temperature": 1.4106622536631024,
+      "val_nll_before": 0.1141098078144354,
+      "val_nll_after": 0.10310618632069185,
+      "test_before": {
+        "ece": 0.014004603872005592,
+        "brier_score": 0.04898002525342734,
+        "negative_log_likelihood": 0.10535810518435958,
+        "errors_confidence": {
+          "gt_0.99": 16,
+          "gt_0.95": 28
+        }
+      },
+      "test_after": {
+        "ece": 0.004829009947739597,
+        "brier_score": 0.04840817897154613,
+        "negative_log_likelihood": 0.097664817422335,
+        "errors_confidence": {
+          "gt_0.99": 2,
+          "gt_0.95": 18
+        }
+      }
+    }
+  }
+}

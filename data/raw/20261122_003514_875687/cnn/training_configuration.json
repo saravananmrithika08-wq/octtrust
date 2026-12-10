@@ -1,0 +1,50 @@
+{
+  "model": "OCT_CNN_Only",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.15.1",
+  "python_version": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "devices": [
+    "/physical_device:CPU:0"
+  ],
+  "dataset_directory": "E:\\OCT_Project\\dataset\\OCT_C8_Cleaned_Sandy_v2",
+  "dataset_manifest_sha256": "d09e38c2043e12468c2a488fc34fa4c321ef03200c33da59fc21514b8f8ac695",
+  "training_source_sha256": "0d2503e649a3a094c20b8dfc255aa964b0a5ff2a6395e0d53b3a4e3a92c37937",
+  "seed": 42,
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 16,
+  "maximum_epochs": 40,
+  "initial_learning_rate": 0.0003,
+  "optimizer": "Adam",
+  "gradient_clipnorm": 1.0,
+  "loss": "sparse_categorical_crossentropy",
+  "class_names": [
+    "AMD",
+    "CNV",
+    "CSR",
+    "DME",
+    "DR",
+    "DRUSEN",
+    "MH",
+    "NORMAL"
+  ],
+  "training_images": 18260,
+  "validation_images": 2793,
+  "total_parameters": 238888,
+  "initialization": "random weights",
+  "checkpoint_selection": "highest validation accuracy",
+  "early_stopping": {
+    "monitor": "val_accuracy",
+    "patience": 10
+  },
+  "learning_rate_reduction": {
+    "monitor": "val_loss",
+    "factor": 0.5,
+    "patience": 3,
+    "minimum_learning_rate": 1e-06
+  },
+  "ablation": "Same CNN extractor as the hybrid; spatial-context and Transformer branch removed; CNN pooled features feed the classifier directly.",
+  "test_set_used": false
+}

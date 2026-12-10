@@ -1,0 +1,24 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Raw source archive bundles and per-scan Grad-CAM overlay PNGs
+source_files/
+outputs/gradcam/overlays/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

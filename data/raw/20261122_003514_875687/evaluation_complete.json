@@ -1,0 +1,51 @@
+{
+  "models": {
+    "hybrid": {
+      "validation_replay": {
+        "accuracy": 0.9670605084138919,
+        "loss": 0.11411008249242202
+      },
+      "test": {
+        "accuracy": 0.9685377189846264,
+        "loss": 0.10535837434949331,
+        "test_images": 2797,
+        "correct_predictions": 2709,
+        "errors": 88,
+        "macro_precision": 0.96884207880787,
+        "macro_recall": 0.9685069586573885,
+        "macro_f1": 0.9684785661483286
+      },
+      "checkpoint": "C:\\Users\\Admin\\PycharmProjects\\OCTClassifier\\OCT_Conference_PyCharm\\conference_hybrid_runs\\20261120_193819_248301\\best_hybrid.keras",
+      "checkpoint_sha256": "9044a275bb50f98f68a878558078cee0e24ee2e1aa149b9863a128596dba3a2e",
+      "dataset_manifest_sha256": "d09e38c2043e12468c2a488fc34fa4c321ef03200c33da59fc21514b8f8ac695",
+      "selected_epoch": 21,
+      "epochs_completed": 31
+    },
+    "cnn": {
+      "validation_replay": {
+        "accuracy": 0.9556032939491587,
+        "loss": 0.13634690132210608
+      },
+      "test": {
+        "accuracy": 0.9524490525563103,
+        "loss": 0.13405187217985975,
+        "test_images": 2797,
+        "correct_predictions": 2664,
+        "errors": 133,
+        "macro_precision": 0.9529410266169843,
+        "macro_recall": 0.9523986901350798,
+        "macro_f1": 0.952330590523556
+      },
+      "checkpoint": "C:\\Users\\Admin\\PycharmProjects\\OCTClassifier\\OCT_Conference_PyCharm\\conference_cnn_runs\\20261121_125652_423026\\best_cnn_only.keras",
+      "checkpoint_sha256": "6ad35a8d617a9c0b133cef667da721505cd4d5f4e356f291ea5269d95fe2bc3b",
+      "dataset_manifest_sha256": "d09e38c2043e12468c2a488fc34fa4c321ef03200c33da59fc21514b8f8ac695",
+      "selected_epoch": 15,
+      "epochs_completed": 25
+    }
+  },
+  "dataset_manifest_sha256": "d09e38c2043e12468c2a488fc34fa4c321ef03200c33da59fc21514b8f8ac695",
+  "test_images": 2797,
+  "tensorflow_version": "2.21.0",
+  "python_version": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "evaluation_source_sha256": "b7daecf43a083735e84cd82f7a18a10e88cbd2d31b31ec25bf498975ade7b260"
+}

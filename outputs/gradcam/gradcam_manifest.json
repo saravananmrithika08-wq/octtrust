@@ -1,0 +1,31 @@
+{
+  "bundle_dir": "20261122_003514_875687",
+  "seed": 42,
+  "per_class_correct": 20,
+  "conf_threshold": 0.95,
+  "target_layers": {
+    "cnn": {
+      "layer_name": "cnn_stage_4_refine_activation",
+      "rationale": "Last convolutional activation feeding GlobalAveragePooling2D."
+    },
+    "hybrid": {
+      "layer_name": "activation_3",
+      "rationale": "Last shared stage-4 convolutional activation feeding GlobalAveragePooling2D before the spatial_context + Transformer branch."
+    }
+  },
+  "case_count": 229,
+  "cnn_overlay_count": 229,
+  "hybrid_overlay_count": 229,
+  "group_counts": {
+    "both_wrong": 57,
+    "high_conf_errors": 35,
+    "correct_sample": 160
+  },
+  "cases_csv": "cases.csv",
+  "contact_sheets": {
+    "both_wrong": "contact_sheet_both_wrong.jpg",
+    "high_conf_errors": "contact_sheet_high_conf_errors.jpg",
+    "correct_sample": "contact_sheet_correct_sample.jpg"
+  },
+  "caveat": "Heat maps are a visual aid only, not proof of what the model sees."
+}

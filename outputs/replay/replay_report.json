@@ -1,0 +1,73 @@
+{
+  "bundle_dir": "20261122_003514_875687",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.16.0",
+  "overall_passed": true,
+  "checkpoint_verification": {
+    "passed": true,
+    "models": {
+      "cnn": {
+        "passed": true,
+        "checkpoint_name": "best_cnn_only.keras",
+        "sha256": "6ad35a8d617a9c0b133cef667da721505cd4d5f4e356f291ea5269d95fe2bc3b"
+      },
+      "hybrid": {
+        "passed": true,
+        "checkpoint_name": "best_hybrid.keras",
+        "sha256": "9044a275bb50f98f68a878558078cee0e24ee2e1aa149b9863a128596dba3a2e"
+      }
+    }
+  },
+  "dataset_verification": {
+    "passed": true,
+    "verified_images": 5590,
+    "split_counts": {
+      "val": 2793,
+      "test": 2797
+    }
+  },
+  "models": {
+    "cnn": {
+      "passed": true,
+      "checkpoint_sha256": "6ad35a8d617a9c0b133cef667da721505cd4d5f4e356f291ea5269d95fe2bc3b",
+      "test_replay": {
+        "test_images": 2797,
+        "label_mismatches": 0,
+        "max_abs_prob_diff": 2.9769134490820193e-08,
+        "mean_abs_prob_diff": 1.262974785007802e-09,
+        "replayed_correct": 2664,
+        "replayed_accuracy": 0.9524490525563103
+      },
+      "validation_replay": {
+        "val_images": 2793,
+        "val_correct": 2669,
+        "replayed_val_accuracy": 0.9556032939491587,
+        "expected_val_accuracy": 0.9556032939491587,
+        "abs_diff": 0.0,
+        "accuracy_matches": true,
+        "saved_csv": "data/derived/val_predictions_cnn.csv"
+      }
+    },
+    "hybrid": {
+      "passed": true,
+      "checkpoint_sha256": "9044a275bb50f98f68a878558078cee0e24ee2e1aa149b9863a128596dba3a2e",
+      "test_replay": {
+        "test_images": 2797,
+        "label_mismatches": 0,
+        "max_abs_prob_diff": 7.700810241706435e-07,
+        "mean_abs_prob_diff": 3.20464747380784e-09,
+        "replayed_correct": 2709,
+        "replayed_accuracy": 0.9685377189846264
+      },
+      "validation_replay": {
+        "val_images": 2793,
+        "val_correct": 2701,
+        "replayed_val_accuracy": 0.9670605084138919,
+        "expected_val_accuracy": 0.9670605084138919,
+        "abs_diff": 0.0,
+        "accuracy_matches": true,
+        "saved_csv": "data/derived/val_predictions_hybrid.csv"
+      }
+    }
+  }
+}
